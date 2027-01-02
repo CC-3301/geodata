@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "paypalbeacon.com",
+        "clickstream.sberbank.ru"
+      ]
+    }
+  ]
+}

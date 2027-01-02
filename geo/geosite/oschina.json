@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "oschina.cn",
+        "oschina.net",
+        "gitee.com",
+        "gitee.io",
+        "giteeusercontent.com",
+        "moark.com"
+      ]
+    }
+  ]
+}
